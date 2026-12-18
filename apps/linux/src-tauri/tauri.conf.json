@@ -80,9 +80,9 @@
         },
         {
           "identifier": "local-companion-drag",
-          "description": "Local setup screens use native window dragging on Linux and Windows.",
+          "description": "Local setup screens use native window dragging on Linux, Windows and Termux/Android.",
           "local": true,
-          "platforms": ["linux", "windows"],
+          "platforms": ["linux", "windows", "android"],
           "webviews": ["main"],
           "permissions": ["allow-window-chrome-drag"]
         },
@@ -100,7 +100,7 @@
           "identifier": "gateway-settings-drag",
           "description": "The local Gateway editor uses native window dragging.",
           "local": true,
-          "platforms": ["linux", "windows"],
+          "platforms": ["linux", "windows", "android"],
           "webviews": ["gateway-settings"],
           "permissions": ["allow-window-chrome-drag"]
         },
