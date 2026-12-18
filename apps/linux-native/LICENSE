@@ -1,0 +1,20 @@
+OpenClaw Native Shell (apps/linux-native)
+==========================================
+
+Copyright (C) 2026 OpenClaw contributors
+
+This component links BUI (https://github.com/ppmpreetham/BUI), which is
+licensed under the GNU General Public License, version 3 or later.
+As a combined work, this component is distributed under the
+GNU General Public License, version 3 or later (GPL-3.0-or-later).
+
+The rest of the OpenClaw repository is licensed under the MIT License and is
+distributed separately; this component is NOT bundled into MIT release
+artifacts. Building or distributing binaries from this directory makes the
+resulting work subject to GPL-3.0-or-later, which requires that the complete
+corresponding source be made available to recipients.
+
+The full text of the GNU General Public License version 3 is available at:
+    https://www.gnu.org/licenses/gpl-3.0.txt
+
+SPDX-License-Identifier: GPL-3.0-or-later
